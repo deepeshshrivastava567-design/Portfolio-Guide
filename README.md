@@ -7,6 +7,7 @@ Welcome to my data portfolio! This page summarizes the projects I've built using
 - [SQL](#sql)
 - [Python](#python)
 - [Power BI](#power-bi)
+- [Microsoft Excel](#Microsoft Excel)
 - [Skills](#skills)
 - [Connect with Me](#connect-with-me)
 
