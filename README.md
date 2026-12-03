@@ -16,6 +16,11 @@ Welcome to my data portfolio! This page summarizes the projects I've built using
 |---|---|---|
 | 🛒 [E-Commerce Database (SQL Capstone)](https://github.com/deepeshshrivastava567-design/E-commerce-sql-analysis.git) | Database design, data analysis | Designed a relational e-commerce database (customers, products, orders) in MySQL and used joins, subqueries, and aggregations to find top customers by spend and best-selling products. Applied window functions (RANK, DENSE_RANK, running totals), created an index on `order_date` and verified it with EXPLAIN, automated an order audit trail with a trigger, built a stored procedure with COMMIT/ROLLBACK for stock-safe ordering, and set up read-only access with GRANT/REVOKE. |
 | 🍕 [Pizza Sales Analysis (SQL Project)](https://github.com/deepeshshrivastava567-design/pizza-sales-analysis-sql.) | Sales Analysis & Revenue Analysis | Analyzed pizza sales data using MySQL to calculate total orders and revenue, identify the highest-priced pizza, find the most popular pizza sizes, and identify top-selling pizza types. Used JOINs, aggregate functions, GROUP BY, subqueries, and date/time functions to analyze category-wise sales, hourly order distribution, average daily pizza sales, top 3 pizza types by revenue, and category-wise revenue contribution. |
+## Microsoft Excel
+
+| **Project Link** | **Area** | **Project Description** | **Tools & Techniques** |
+| --- | --- | --- | --- |
+| 📊 [Sales Performance Dashboard (Excel Project)](https://github.com/deepeshshrivastava567-design/Excel-Sales-Performance-Dashboard) | Sales Analysis & Business Intelligence | Developed an interactive Sales Performance Dashboard using Microsoft Excel to analyze sales data and generate meaningful business insights. Created KPIs including Total Revenue, Gross Profit, Gross Profit Margin, COGS, and Units Sold. Performed monthly sales analysis, country-wise and region-wise performance analysis, and compared sales channel contributions using Pivot Tables and data visualization. | Microsoft Excel, Pivot Tables, KPI Analysis, Data Analysis, Data Visualization |
 
 ## Python
 
