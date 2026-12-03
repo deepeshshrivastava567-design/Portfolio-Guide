@@ -7,7 +7,7 @@ Welcome to my data portfolio! This page summarizes the projects I've built using
 - [SQL](#sql)
 - [Python](#python)
 - [Power BI](#power-bi)
-- - [Microsoft Excel](https://github.com/deepeshshrivastava567-design/Portfolio-Guide#microsoft-excel)
+- [Microsoft Excel](#microsoft-excel)
 - [Skills](#skills)
 - [Connect with Me](#connect-with-me)
 
